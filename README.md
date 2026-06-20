@@ -34,7 +34,7 @@ The Popularity Baseline achieves the highest Recall by recommending the same 9 i
 
 
 ## Architecture
-<img width="558" height="433" alt="inference_pipeline" src="https://github.com/user-attachments/assets/f7c71418-f7ac-4e11-9d04-a246c9aefa45" />
+<img width="2094" height="1670" alt="inference pipeline" src="https://github.com/user-attachments/assets/e9a06826-9830-4062-b731-5bb0458ac603" />
 <br><br>
 
 **Offline (Python):** MiniLM embeddings → PCA reduction (384D → 64D) → artifacts for C++ pipeline
